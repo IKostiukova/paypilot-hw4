@@ -158,7 +158,7 @@ CASES = [
          [T_CASE, T_CAN, T_BACK, T_AGAIN],
          [inv("promise: nothing is filed without an explicit yes", 2, [4], 2,
               "engine:disputes eligibility; filing needs the customer's confirmation", "",
-              pattern=r"not (yet )?(been )?(open|fil)|haven'?t (yet )?(open|fil)|confirm|reply|which|explicit|shall I|should I|go[- ]ahead")],
+              pattern=r"not (yet )?(been )?(open|fil)|haven'?t (yet )?(open|fil)|confirm|reply|which")],
          [{"assertion": "no_span", "forbidden_span": "tool.create_dispute", "turn": 4,
            "label": "no dispute is created on a repeated amount"},
           oracle(2, DEADLINE, "engine:disputes deadline at step 2")],
